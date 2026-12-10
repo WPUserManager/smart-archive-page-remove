@@ -2,7 +2,7 @@
 Contributors: wpusermanager, petersplugins
 Tags: archive page, remove archive, author archive, date archive, category archive
 Requires at least: 4.0
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 5.1.4
 Requires PHP: 5.4
 License: GPLv2+
